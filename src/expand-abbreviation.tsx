@@ -21,7 +21,7 @@ function getIndent() {
   return indentation === "tab" ? "\t" : " ".repeat(Number(indentation));
 }
 
-const OUTPUT_HINT = { paste: "pastes", copy: "copies", both: "pastes and copies" };
+const OUTPUT_HINT = { paste: "paste", copy: "copy", both: "paste and copy" };
 
 export default function Command() {
   const { output, placeCursor } = getPreferenceValues<Preferences>();
@@ -80,13 +80,13 @@ export default function Command() {
         <List.EmptyView
           icon={Icon.Code}
           title="Type an Emmet abbreviation"
-          description={`↵ expands, ↵ again ${OUTPUT_HINT[output]}`}
+          description={`Press ⏎ to expand, ⏎ again to ${OUTPUT_HINT[output]} (change in settings)`}
         />
       ) : (
         <List.Item
           icon={Icon.Code}
           title={abbreviation}
-          subtitle={html === undefined ? "↵ to expand" : undefined}
+          subtitle={html === undefined ? "⏎ to expand" : undefined}
           detail={html !== undefined && <List.Item.Detail markdown={"````html\n" + html + "\n````"} />}
           actions={
             <ActionPanel>
