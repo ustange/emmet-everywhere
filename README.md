@@ -1,4 +1,6 @@
-# Emmet für Raycast
+# Emmet Everywhere
+
+Raycast-Extension, die Emmet-Abkürzungen in jeder App verfügbar macht.
 
 1. „Expand Emmet Abbreviation“ in Raycast starten
 2. Abkürzung eingeben, z. B. `ul>li.item$*3>a{Link $}`
