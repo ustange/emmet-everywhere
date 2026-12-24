@@ -25,9 +25,9 @@ This works by simulating arrow keys, which has some limitations:
 - The position may be off if the editor wraps long lines or reformats pasted code.
 - With long HTML, the jump takes a moment. Wait until the cursor has settled before typing.
 
-## Installation
+## Development
 
-Requires Node ≥ 22.22.2 (`nvm use`).
+Building from source requires Node ≥ 22.22.2 (`nvm use`).
 
 ```bash
 npm install

@@ -2,7 +2,7 @@
   "$schema": "https://www.raycast.com/schemas/extension.json",
   "name": "emmet-everywhere",
   "title": "Emmet Everywhere",
-  "description": "Expand Emmet abbreviations and paste the HTML into the frontmost app",
+  "description": "Expand Emmet abbreviations into HTML, preview the result, then paste it into any app or copy it to the clipboard.",
   "icon": "icon.png",
   "author": "uwe.stange",
   "license": "MIT",
@@ -12,11 +12,18 @@
   "categories": [
     "Developer Tools"
   ],
+  "keywords": [
+    "emmet",
+    "html",
+    "abbreviation",
+    "snippet",
+    "zen coding"
+  ],
   "commands": [
     {
       "name": "expand-abbreviation",
       "title": "Expand Emmet Abbreviation",
-      "description": "Type an Emmet abbreviation, preview the HTML and paste it into the frontmost app",
+      "description": "Type an Emmet abbreviation, preview the HTML, then paste it into the frontmost app or copy it.",
       "mode": "view"
     }
   ],
@@ -103,7 +110,8 @@
     "build": "ray build",
     "dev": "ray develop",
     "lint": "ray lint",
-    "fix-lint": "ray lint --fix"
+    "fix-lint": "ray lint --fix",
+    "publish": "npx @raycast/api@latest publish"
   },
   "dependencies": {
     "@raycast/api": "^2.18.1",
