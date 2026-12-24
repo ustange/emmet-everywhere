@@ -1,4 +1,4 @@
-// emmet liefert Typen mit, verweist in seinen package.json-"exports" aber nicht darauf.
+// emmet ships types but does not reference them in its package.json "exports".
 declare module "emmet" {
   interface Options {
     "output.indent"?: string;

@@ -31,7 +31,7 @@ export default function Command() {
 
   function handleChange(text: string) {
     setAbbreviation(text);
-    // Nach einer Änderung muss Enter erst wieder expandieren, statt veraltetes HTML einzufügen.
+    // After an edit, Enter must expand again instead of pasting stale HTML.
     if (text !== abbreviation) setExpansion(undefined);
   }
 
@@ -53,7 +53,7 @@ export default function Command() {
   }
 
   async function handlePaste({ html, cursor }: Expansion, alsoCopy = false) {
-    // Erst am Ende zur Root-Ansicht wechseln: Das beendet den Command, der Cursor muss vorher sitzen.
+    // Pop to root last: it ends the command, so the cursor must be in place by then.
     await closeMainWindow({ popToRootType: PopToRootType.Suspended });
     if (alsoCopy) await Clipboard.copy(html);
     await Clipboard.paste(html);

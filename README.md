@@ -1,37 +1,37 @@
 # Emmet Everywhere
 
-Raycast-Extension, die Emmet-Abkürzungen in jeder App verfügbar macht.
+A Raycast extension that brings Emmet abbreviations to every app.
 
-1. „Expand Emmet Abbreviation“ in Raycast starten
-2. Abkürzung eingeben, z. B. `ul>li.item$*3>a{Link $}`
-3. **↵** expandiert und zeigt das HTML als Vorschau
-4. **↵** schließt das Fenster und fügt das HTML in die aktive App ein (änderbar, siehe Ausgabe)
+1. Run "Expand Emmet Abbreviation" in Raycast
+2. Type an abbreviation, e.g. `ul>li.item$*3>a{Link $}`
+3. Press **↵** to expand it and preview the HTML
+4. Press **↵** again to close the window and paste the HTML into the frontmost app (configurable, see Output)
 
-## Ausgabe
+## Output
 
-Unter „Output“ legst du fest, was das zweite **↵** tut: einfügen (Standard), nur in die Zwischenablage kopieren oder beides. **⌘↵** kopiert nur, bzw. fügt ein, wenn „Copy to Clipboard“ eingestellt ist.
+The "Output" preference sets what the second **↵** does: paste (default), copy to the clipboard only, or both. **⌘↵** only copies, or pastes if "Copy to Clipboard" is selected.
 
-## Einrückung
+## Indentation
 
-In den Raycast-Einstellungen der Extension unter „Indentation“ wählbar: Tab (Standard) oder 1–8 Leerzeichen.
+Set the "Indentation" preference to a tab (default) or 1–8 spaces.
 
 ## Cursor (optional)
 
-Standardmäßig aus, einschaltbar über „Place cursor at the first edit point“. Nach dem Einfügen springt der Cursor dann an die erste leere Stelle (Tag-Inhalt oder Attribut). Gibt es nur vorbelegte Stellen, wird die erste markiert.
+Off by default. Turn it on with "Place cursor at the first edit point". After pasting, the cursor then jumps to the first empty edit point (tag content or attribute). If all edit points have default values, the first one is selected.
 
-Mögliche Probleme, weil dafür Pfeiltasten simuliert werden:
+This works by simulating arrow keys, which has some limitations:
 
-- Raycast braucht Freigaben unter Datenschutz & Sicherheit → Bedienungshilfen und Automation („System Events“).
-- Die Position kann danebenliegen, wenn der Editor lange Zeilen umbricht oder eingefügten Code umformatiert.
-- Bei langem HTML dauert der Sprung einen Moment. Erst weitertippen, wenn der Cursor steht.
+- Raycast needs permission under Privacy & Security → Accessibility and Automation ("System Events").
+- The position may be off if the editor wraps long lines or reformats pasted code.
+- With long HTML, the jump takes a moment. Wait until the cursor has settled before typing.
 
 ## Installation
 
-Benötigt Node ≥ 22.22.2 (`nvm use`).
+Requires Node ≥ 22.22.2 (`nvm use`).
 
 ```bash
 npm install
 npm run dev
 ```
 
-Nach dem ersten `npm run dev` bleibt die Extension in Raycast installiert, der Prozess kann mit Ctrl+C beendet werden.
+The extension stays installed in Raycast after the first `npm run dev`, so you can stop the process with Ctrl+C.

@@ -5,12 +5,12 @@ import type { CursorMove } from "./expansion";
 const KEY = { left: 123, right: 124, up: 126 };
 
 /**
- * Geht zeilenweise nach oben und dann vom Zeilenende nach links. So stimmt die Position auch,
- * wenn der Editor den eingefügten Code neu einrückt.
+ * Moves up line by line, then left from the end of the line. This keeps the position correct
+ * even if the editor re-indents the pasted code.
  */
 export function buildScript({ up, left, select }: CursorMove): string {
   return [
-    "delay 0.15", // Die App muss das Einfügen erst verarbeitet haben.
+    "delay 0.15", // Give the app time to process the paste.
     'tell application "System Events"',
     `repeat ${up} times`,
     `key code ${KEY.up}`,
